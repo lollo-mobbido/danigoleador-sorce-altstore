@@ -1,0 +1,39 @@
+{
+  "name": "Danigoleador Source",
+  "subtitle": "Danigoleador Official Source",
+  "description": "Danigoleador Official Source",
+  "iconURL": "https://i.imgur.com/J0lHLIT.png",
+  "website": "",
+  "patreonURL": "",
+  "tintColor": "#2a1eb6",
+  "featuredApps": [
+    "nt.nr.ios"
+  ],
+  "headerURL": "https://i.imgur.com/C1nq10s.png",
+  "apps": [
+    {
+      "name": "NR v11.548.0",
+      "bundleIdentifier": "nt.nr.ios",
+      "marketplaceID": "",
+      "developerName": "Nulls Royale",
+      "subtitle": "",
+      "localizedDescription": "",
+      "iconURL": "https://i.imgur.com/rg2WWMR.png",
+      "tintColor": "#047cdc",
+      "category": "other",
+      "screenshots": [],
+      "versions": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSAdvertisingAttributionReportEndpoint": "https://appsflyer-skadnetwork.com/",
+          "NSCameraUsageDescription": "Camera access is needed to scan QR codes.",
+          "NSUserTrackingUsageDescription": "Clash Royale would like permission to track you across apps and websites owned by other companies. Your data will be used for audience insights, analytics and improving our services.",
+          "NSPhotoLibraryUsageDescription": "Photo library access is needed to send screenshots to the Support."
+        }
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
